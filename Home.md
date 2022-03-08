@@ -1,0 +1,1 @@
+# Welcome to the Gravity-Gun-Parkour-Game wiki!
